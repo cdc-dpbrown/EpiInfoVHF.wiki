@@ -20,10 +20,14 @@ Workflows, business logic, and data entry were designed by public health staff s
 ![Case Management Screen Shot](https://github.com/cdc-dpbrown/EpiInfoVHF/blob/master/github/img/CaseManagement.png)
 All data displayed in this image is fictional and was created for demonstration purposes only
 
-![Case Management Screen Shot](https://github.com/cdc-dpbrown/EpiInfoVHF/blob/master/github/img/CaseManagement.png)
+![Case Management Screen Shot](https://github.com/cdc-dpbrown/EpiInfoVHF/blob/master/github/img/Contacts.png)
+All data displayed in this image is fictional and was created for demonstration purposes only
 
-![Case Management Screen Shot](https://github.com/cdc-dpbrown/EpiInfoVHF/blob/master/github/img/CaseManagement.png)
+![Case Management Screen Shot](https://github.com/cdc-dpbrown/EpiInfoVHF/blob/master/github/img/21DayReport.png)
+All data displayed in this image is fictional and was created for demonstration purposes only
 
-![Case Management Screen Shot](https://github.com/cdc-dpbrown/EpiInfoVHF/blob/master/github/img/CaseManagement.png)
+![Case Management Screen Shot](https://github.com/cdc-dpbrown/EpiInfoVHF/blob/master/github/img/Analysis.png)
+All data displayed in this image is fictional and was created for demonstration purposes only
 
-![Case Management Screen Shot](https://github.com/cdc-dpbrown/EpiInfoVHF/blob/master/github/img/CaseManagement.png)
+![Case Management Screen Shot](https://github.com/cdc-dpbrown/EpiInfoVHF/blob/master/github/img/ShortEntryForm.png)
+All data displayed in this image is fictional and was created for demonstration purposes only
