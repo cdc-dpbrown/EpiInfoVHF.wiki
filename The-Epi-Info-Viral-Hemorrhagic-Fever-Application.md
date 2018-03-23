@@ -18,6 +18,12 @@ Workflows, business logic, and data entry were designed by public health staff s
 # Screenshots
 
 ![Case Management Screen Shot](https://github.com/cdc-dpbrown/EpiInfoVHF/blob/master/github/img/CaseManagement.png)
+All data displayed in this image is fictional and was created for demonstration purposes only
 
+![Case Management Screen Shot](https://github.com/cdc-dpbrown/EpiInfoVHF/blob/master/github/img/CaseManagement.png)
 
+![Case Management Screen Shot](https://github.com/cdc-dpbrown/EpiInfoVHF/blob/master/github/img/CaseManagement.png)
 
+![Case Management Screen Shot](https://github.com/cdc-dpbrown/EpiInfoVHF/blob/master/github/img/CaseManagement.png)
+
+![Case Management Screen Shot](https://github.com/cdc-dpbrown/EpiInfoVHF/blob/master/github/img/CaseManagement.png)
