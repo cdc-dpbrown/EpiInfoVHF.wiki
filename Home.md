@@ -17,7 +17,7 @@ Workflows, business logic, and data entry were designed by public health staff s
 
 # Screenshots
 
-![]([https://github.com/cdc-dpbrown/EpiInfoVHF/github/img/CaseManagement.png])
+[]([https://github.com/cdc-dpbrown/EpiInfoVHF/github/img/CaseManagement.png])
 
 ![Case Management Screen Shot](https://github.com/cdc-dpbrown/EpiInfoVHF/github/img/CaseManagement.png)
 
