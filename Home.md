@@ -16,3 +16,8 @@ The application implements a large number of complex business rules associated w
 Workflows, business logic, and data entry were designed by public health staff specializing in outbreaks of viral hemorrhagic fever in Africa. Their continued feedback has driven continual development of the application since mid-2013.
 
 # Screenshots
+
+![]([https://github.com/cdc-dpbrown/EpiInfoVHF/github/img/CaseManagement.png])
+
+![Case Management Screen Shot](https://github.com/cdc-dpbrown/EpiInfoVHF/github/img/CaseManagement.png)
+
